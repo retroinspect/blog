@@ -1,0 +1,26 @@
+title: retroinspect's blog
+email: sangachoi2103@gmail.com
+description: >-
+  개발 경험과 생각을 기록하는 블로그입니다.
+baseurl: "/blog"
+url: "https://retroinspect.github.io"
+github_username: retroinspect
+
+theme: minima
+
+minima:
+  skin: classic
+  social_links:
+    - { platform: github, user_url: "https://github.com/retroinspect" }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+permalink: /:year/:month/:day/:title/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - .github
